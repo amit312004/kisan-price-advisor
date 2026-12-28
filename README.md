@@ -11,3 +11,9 @@ Crops prices forecasting and advice to sell or hold the crops in order to have t
 - Weather: Open-Meteo historical weather API (CC BY 4.0), daily rainfall and temperature at each mandi
 - Holidays: Python `holidays` package (India); Diwali dates added manually
 - MSP: Directorate of Economics and Statistics, Ministry of Agriculture and Farmers Welfare
+
+## Validation and baselines
+- Walk-forward validation: train on all years before the test year, test on 2022, 2023, 2024 and 2025,
+  with an h-day gap to prevent target leakage
+- Baselines: no change, seasonal naive (same period last year), mean reversion (30-day average)
+- Best baseline MAE (percentage points): 7 days [x], 14 days [x], 28 days [x]
